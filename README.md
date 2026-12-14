@@ -1,6 +1,6 @@
-# PS6: Does a Synthetic Market Move Together Like the Real Market?
+# Does a Synthetic Market Move Together Like the Real Market?
 
-*CHEME 5660 · Cornell University · Fall 2026 · Advanced track · Julia*
+*Cornell CHEME 5660, Problem Set 6 · Fall 2026 · Advanced track · Julia*
 
 A factor model that generates synthetic stock returns: SPY, plus 11 sector factors each drawn from its own jump hidden Markov model, plus idiosyncratic noise. The question is whether the synthetic market reproduces the real market's correlation structure: within sectors, across sectors, and for specific pairs (Real Estate/Utilities, Consumer Staples/IT, Energy/IT). It also tests whether four macroeconomic FRED series (such as the oil price, the 10-year yield and breakeven inflation) can replace the sector factors.
 
